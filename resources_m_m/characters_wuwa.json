@@ -240,6 +240,34 @@
     "name": "Lily"
   },
   {
+    "id": "anna",
+    "name": "Anna"
+  },
+  {
+    "id": "april",
+    "name": "April"
+  },
+  {
+    "id": "cairn",
+    "name": "Cairn"
+  },
+  {
+    "id": "gordia",
+    "name": "Gordia"
+  },
+  {
+    "id": "i_ya",
+    "name": "I.YA"
+  },
+  {
+    "id": "lucielle",
+    "name": "Lucielle"
+  },
+  {
+    "id": "simulsys",
+    "name": "Simulsys"
+  },
+  {
     "id": "character_skin_carlotta_splashing_summer",
     "name": "Character Skin Carlotta Splashing Summer"
   },
@@ -278,5 +306,9 @@
   {
     "id": "character_skin_zani_downtown_repose",
     "name": "Character Skin Zani Downtown Repose"
+  },
+  {
+    "id": "character_skin_hiyuki_lune_noire",
+    "name": "Character Skin Hiyuki Lune Noire"
   }
 ]

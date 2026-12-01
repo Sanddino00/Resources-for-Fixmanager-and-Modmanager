@@ -268,6 +268,14 @@
     "name": "Sunbringer"
   },
   {
+    "id": "cecilia_lorei",
+    "name": "Cecilia Lorei"
+  },
+  {
+    "id": "hugie_hermond",
+    "name": "Hugie Hermond"
+  },
+  {
     "id": "character_skin_alice_sea_of_thyme",
     "name": "Character Skin Alice Thymefield Sea of Thyme"
   },
@@ -394,5 +402,13 @@
   {
     "id": "character_skin_sunna_delusions_in_business",
     "name": "Character Skin Sunna Delusions in Business"
+  },
+  {
+    "id": "character_skin_robin_cosmic_beat",
+    "name": "Character Skin Robin Cosmic Beat"
+  },
+  {
+    "id": "character_skin_sunbringer_moonlit_promenade",
+    "name": "Character Skin Sunbringer Moonlit Promenade"
   }
 ]
