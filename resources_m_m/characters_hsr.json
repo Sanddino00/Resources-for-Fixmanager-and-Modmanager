@@ -224,6 +224,10 @@
     "name": "Ellen"
   },
   {
+    "id": "hearthlorn",
+    "name": "Hearthlorn"
+  },
+  {
     "id": "character_skin_march7hunt_thumb",
     "name": "March 7th Hunt"
   },
@@ -410,5 +414,9 @@
   {
     "id": "character_skin_aeon_aha_star_lotto",
     "name": "Character Skin Aeon ★ Aha Star Lotto"
+  },
+  {
+    "id": "character_skin_yao_guang_fleeting_glow",
+    "name": "Character Skin Yao Guang Fleeting Glow"
   }
 ]
